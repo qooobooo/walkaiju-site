@@ -44,7 +44,8 @@ strong { box-shadow: inset 0 -0.35em 0 color-mix(in srgb, var(--mark) 55%, trans
 <h2>Где хранятся данные</h2>
 <ul>
 <li><strong>История шагов хранится в кэше приложения на телефоне.</strong> Обычная системная резервная копия приложения не включает этот кэш. Телефон может очистить его раньше. При следующем чтении игра может восстановить доступные записи, если разрешение действует.</li>
-<li>Кайдзю, яйца и находки сохраняются отдельно. На Android системная резервная копия может включать игровой прогресс в зависимости от настроек устройства. На iPhone в поддерживаемых версиях можно сохранить прогресс в выбранный файл или включить копии через Game Center и iCloud. В такие копии игра не добавляет историю шагов.</li>
+<li>Кайдзю, яйца и находки сохраняются отдельно. На Android системная резервная копия может включать игровой прогресс в зависимости от настроек устройства. На iPhone в поддерживаемых версиях можно сохранить прогресс в выбранный файл или включить копии через Game Center и iCloud. В эти копии для iPhone игра не добавляет историю шагов.</li>
+<li>В поддерживаемых версиях Android по твоему выбору Walkaiju сохраняет игровые слоты и доступную в игре историю шагов в зашифрованный файл переноса `.wkm` в выбранной локальной папке. Код восстановления сохраняешь отдельно. Walkaiju обрабатывает перенос на устройстве. Разработчик не получает файл, код или данные из него. Чтобы удалить эту копию, удали файл в приложении «Файлы» и отдельно удали свою запись кода.</li>
 <li>При удалении приложения удаляются его локальные данные. Записи в Apple Health или Health Connect остаются под твоим управлением. Копии, которые ты сохранил отдельно, можно удалить там, где они хранятся.</li>
 </ul>
 <h2>Чего мы не делаем</h2>
@@ -80,7 +81,8 @@ strong { box-shadow: inset 0 -0.35em 0 color-mix(in srgb, var(--mark) 55%, trans
 <h2>Where your data is kept</h2>
 <ul>
 <li><strong>Step history is kept in the app’s cache on your phone.</strong> The device’s regular app backup excludes this cache. Your device may clear it sooner. With permission, Walkaiju can read available step records again the next time it runs.</li>
-<li>Your kaiju, eggs and finds are saved separately. On Android, the system may back up this game progress depending on your device settings. On iPhone, supported versions let you export progress to a file of your choice or enable saved games through Game Center and iCloud. Walkaiju excludes step history from these copies.</li>
+<li>Your kaiju, eggs and finds are saved separately. On Android, the system may back up this game progress depending on your device settings. On iPhone, supported versions let you export progress to a file of your choice or enable saved games through Game Center and iCloud. Walkaiju excludes step history from these iPhone copies.</li>
+<li>On supported Android versions, you can choose to export your game slots and the step history still available in the game to an encrypted `.wkm` transfer file in a local folder you select. Keep the recovery code separately. Walkaiju processes the transfer on your device. The developer does not receive the file, the code, or its contents. To delete this copy, delete the file using your file manager and discard your separate record of the code.</li>
 <li>Uninstalling the app removes its local data. You keep control of the original records in Apple Health or Health Connect. You can delete separately saved copies wherever you chose to keep them.</li>
 </ul>
 <h2>What we never do</h2>
